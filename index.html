@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Java 18일 따라 하기 · 목록</title>
+<style>
+:root{--g:#f6f5f2;--ink:#1d232b;--m:#5d6571;--ln:#d3d0c8;--a:#1f4f82}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:18px/1.6 "Pretendard Variable",Pretendard,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h3,p,ol{margin:0;padding:0}ol{list-style:none}a{color:inherit}:focus-visible{outline:3px solid var(--a);outline-offset:3px}
+main{max-width:1080px;margin:0 auto;padding:56px 24px 72px}
+h1{font-size:2.6rem;line-height:1.25;font-weight:800;letter-spacing:-.02em;margin-bottom:14px}
+.lead{max-width:44rem}.lead+.lead{color:var(--m);margin-top:6px}
+nav{margin:32px 0 8px}nav ol{display:grid;grid-template-columns:repeat(9,1fr);border:1px solid var(--ln);border-width:1px 0 0 1px}
+nav a{display:grid;place-items:center;min-height:52px;border:1px solid var(--ln);border-width:0 1px 1px 0;text-decoration:none;font-weight:700;color:var(--a);font-variant-numeric:tabular-nums}
+nav a:hover{background:var(--a);color:#fff}nav p{color:var(--m);font-size:1rem;margin-bottom:8px}
+h2{font-size:1.7rem;font-weight:800;letter-spacing:-.02em;margin-top:56px}h2 span{font-size:1.1rem;font-weight:400;letter-spacing:0;color:var(--m);margin-left:6px}h2+p{color:var(--m);padding-bottom:16px;border-bottom:2px solid var(--ink)}
+li>a{text-decoration:none}main>ol a{display:grid;grid-template-columns:380px minmax(0,1fr);gap:32px;padding:28px 0;border-bottom:1px solid var(--ln);align-items:center}
+img{display:block;width:100%;height:auto;border:1px solid var(--ln)}
+.n{color:var(--m);font-size:1rem}.n b{color:var(--a);font-size:1.2rem;margin-right:8px}h3{font-size:1.45rem;line-height:1.4;font-weight:700;letter-spacing:-.02em;margin:2px 0 8px}
+main>ol a:hover h3{color:var(--a);text-decoration:underline;text-underline-offset:.2em}.l{color:var(--m);font-size:1rem;margin-top:10px}.l b{color:var(--ink);margin-right:6px}
+@media(max-width:760px){main{padding:32px 16px 48px}h1{font-size:1.9rem}nav ol{grid-template-columns:repeat(5,1fr)}h2{font-size:1.45rem;margin-top:44px}main>ol a{grid-template-columns:minmax(0,1fr);gap:14px;padding:22px 0}h3{font-size:1.25rem}}
+li>.hw{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:12px 0 16px;border-bottom:1px solid var(--ln)}main>ol li:has(.hw)>a:not(.hwb){border-bottom:0;padding-bottom:12px}main>ol .hw a{display:inline-block;padding:8px 14px;border:2px solid var(--a);border-bottom:2px solid var(--a);border-radius:8px;color:var(--a);font-weight:700}main>ol .hw a:hover{background:var(--a);color:#fff}.hw span{color:var(--m);font-size:1rem}
+
+main>ol>li>a,main>ol>li.off{display:block;padding:22px 0;border-bottom:1px solid var(--ln)}main>ol>li.off{color:#6b7280}.off .n b{color:#6b7280}nav span{display:grid;place-items:center;min-height:52px;border:1px solid var(--ln);border-width:0 1px 1px 0;color:#767c86}.hw{gap:10px}.hw a{display:inline-block!important;padding:8px 16px!important;border:2px solid var(--a)!important;border-radius:8px;color:var(--a);font-weight:700}
+@media(max-width:760px){nav ol{grid-template-columns:repeat(6,1fr)}}
+</style></head><body><main>
+<h1>Java 18일 따라 하기</h1>
+<p class="lead">온라인 가게 신몰의 상품, 장바구니, 주문을 Java로 만듭니다. 화면의 그림을 보고 Eclipse에서 코드를 한 줄씩 그대로 씁니다.</p>
+<p class="lead">1일차부터 차례로 하세요. 보던 날을 다시 열면 마지막에 본 화면부터 이어집니다.</p>
+<nav aria-label="날짜로 바로 가기"><p>숫자를 누르면 그날 교안이 열립니다. 색이 옅은 날은 준비하고 있습니다.</p><ol><li><span>1</span></li><li><span>2</span></li><li><span>3</span></li><li><span>4</span></li><li><span>5</span></li><li><span>6</span></li><li><span>7</span></li><li><span>8</span></li><li><span>9</span></li><li><span>10</span></li><li><span>11</span></li><li><span>12</span></li><li><span>13</span></li><li><span>14</span></li><li><span>15</span></li><li><span>16</span></li><li><span>17</span></li><li><span>18</span></li></ol></nav>
+<h2>기본 문법 <span>1~7일차</span></h2><p>값을 저장하고, 계산하고, 되풀이합니다.</p>
+<ol><li id="d1" class="off"><div><p class="n"><b>1일차</b> 준비 중</p><h3>Eclipse와 첫 프로그램</h3><p>JDK 21과 Eclipse를 설치하고 첫 프로그램을 실행합니다.</p><p class="l"><b>배우는 것</b> 소스 파일, 컴파일, 클래스 파일, Console</p></div></li>
+<li id="d2" class="off"><div><p class="n"><b>2일차</b> 준비 중</p><h3>파일 구조, 출력, 변수</h3><p>신몰의 상품 정보를 변수에 저장하고 출력합니다.</p><p class="l"><b>배우는 것</b> 패키지, 클래스, main, 출력, 변수</p></div></li>
+<li id="d3" class="off"><div><p class="n"><b>3일차</b> 준비 중</p><h3>자료형과 문자열</h3><p>상품의 가격, 무게, 등급을 알맞은 자료형으로 저장합니다.</p><p class="l"><b>배우는 것</b> 정수, 소수점이 있는 수, 문자, 참과 거짓, 문자열, 형변환</p></div></li>
+<li id="d4" class="off"><div><p class="n"><b>4일차</b> 준비 중</p><h3>연산자, 조건문, 키보드 입력</h3><p>입력한 수량으로 배송비와 할인을 계산합니다.</p><p class="l"><b>배우는 것</b> 연산자, if, Scanner</p></div></li>
+<li id="d5" class="off"><div><p class="n"><b>5일차</b> 준비 중</p><h3>조건문 응용과 반복문</h3><p>여러 상품의 값을 되풀이해서 계산합니다.</p><p class="l"><b>배우는 것</b> switch, while, for</p></div></li>
+<li id="d6" class="off"><div><p class="n"><b>6일차</b> 준비 중</p><h3>반복 멈추기와 배열</h3><p>상품 여러 개를 배열 하나에 저장합니다.</p><p class="l"><b>배우는 것</b> break, continue, 배열</p></div></li>
+<li id="d7" class="off"><div><p class="n"><b>7일차</b> 준비 중</p><h3>메서드와 디버그</h3><p>계산하는 코드에 이름을 붙여 다시 씁니다.</p><p class="l"><b>배우는 것</b> 메서드, 매개변수, return, Eclipse 디버그</p></div></li></ol>
+<h2>클래스와 객체 <span>8~13일차</span></h2><p>상품과 주문을 객체로 만듭니다.</p>
+<ol><li id="d8" class="off"><div><p class="n"><b>8일차</b> 준비 중</p><h3>클래스와 객체</h3><p>상품 하나를 객체 하나로 만듭니다.</p><p class="l"><b>배우는 것</b> 클래스, 객체, 필드, 메서드</p></div></li>
+<li id="d9" class="off"><div><p class="n"><b>9일차</b> 준비 중</p><h3>생성자와 오버로딩</h3><p>객체를 만들면서 값을 저장합니다.</p><p class="l"><b>배우는 것</b> 생성자, this, 오버로딩</p></div></li>
+<li id="d10" class="off"><div><p class="n"><b>10일차</b> 준비 중</p><h3>패키지, static, enum</h3><p>주문 상태를 정해진 값으로만 씁니다.</p><p class="l"><b>배우는 것</b> 패키지, import, static, enum</p></div></li>
+<li id="d11" class="off"><div><p class="n"><b>11일차</b> 준비 중</p><h3>상속과 접근 제한</h3><p>공통된 부분을 한 클래스에 모읍니다.</p><p class="l"><b>배우는 것</b> 상속, private, getter, setter</p></div></li>
+<li id="d12" class="off"><div><p class="n"><b>12일차</b> 준비 중</p><h3>오버라이딩과 형 변환</h3><p>물려받은 메서드를 알맞게 바꿉니다.</p><p class="l"><b>배우는 것</b> 오버라이딩, 객체의 형 변환, 애너테이션</p></div></li>
+<li id="d13" class="off"><div><p class="n"><b>13일차</b> 준비 중</p><h3>추상 클래스와 인터페이스</h3><p>할인 방법을 바꿔 끼울 수 있게 만듭니다.</p><p class="l"><b>배우는 것</b> 추상 클래스, 인터페이스</p></div></li></ol>
+<h2>자주 쓰는 기능 <span>14~18일차</span></h2><p>여러 자료를 다루고 저장합니다.</p>
+<ol><li id="d14" class="off"><div><p class="n"><b>14일차</b> 준비 중</p><h3>문자열, 예외 처리, 날짜와 시간</h3><p>잘못된 입력에도 멈추지 않게 합니다.</p><p class="l"><b>배우는 것</b> 문자열 메서드, try, catch, LocalDate</p></div></li>
+<li id="d15" class="off"><div><p class="n"><b>15일차</b> 준비 중</p><h3>List, Set, Map, record</h3><p>장바구니와 회원 목록을 만듭니다.</p><p class="l"><b>배우는 것</b> List, Set, Map, 제네릭, record</p></div></li>
+<li id="d16" class="off"><div><p class="n"><b>16일차</b> 준비 중</p><h3>파일, Gradle, 테스트</h3><p>주문을 파일에 저장하고 코드를 시험합니다.</p><p class="l"><b>배우는 것</b> 파일 저장과 읽기, Gradle, JUnit</p></div></li>
+<li id="d17" class="off"><div><p class="n"><b>17일차</b> 준비 중</p><h3>람다와 Stream</h3><p>상품을 고르고 정렬하고 합계를 구합니다.</p><p class="l"><b>배우는 것</b> 람다, Stream, Comparator, Optional</p></div></li>
+<li id="d18" class="off"><div><p class="n"><b>18일차</b> 준비 중</p><h3>AI 역량 평가</h3><p>배운 것으로 주문 기능을 완성합니다.</p><p class="l"><b>배우는 것</b> 1일차부터 17일차까지</p></div></li></ol>
+</main></body></html>
